@@ -5,9 +5,8 @@
  */
 package javaapplication3.newpackage;
 
-/**
- *
- * @author Jannat
+/*
+ Gulnaz
  */
 
 
@@ -91,4 +90,4 @@ Examples: import java.lang.Math; public class MyProgram { public static void mai
 
 Q#4:Error in the first Question?
 
-Ans: Missing @override before describing the Methods.
+Ans: Missing @override before describing the Methods also missing import class.
